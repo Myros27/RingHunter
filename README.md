@@ -212,7 +212,7 @@ repository**, so read them as notes, not theorems.
 ## 6. The solver and its evolution
 
 [`src/ring2_hunter_v7.rs`](src/ring2_hunter_v7.rs) is a single-file Rust program with no
-dependencies. Older versions are in [`src/archive/`](src/archive/).
+dependencies. Earlier versions are superseded; the sources of v3, v4, v6 and v6b remain in the git history (commit `6ef1d67`, folder `src/archive/`).
 
 | version | idea |
 |---|---|
@@ -313,7 +313,6 @@ fi
 LICENSE                         WTFPL v2
 PROBLEM.txt                     exact problem statement (7-bit ASCII)
 src/ring2_hunter_v7.rs          current solver
-src/archive/                    v3, v4, v6, v6b
 scripts/verify_certificates.py  independent exact verifier (stdlib only)
 scripts/generate_c6_chiral_19ring.py
 scripts/b2_shell_variant.py
