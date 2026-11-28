@@ -279,7 +279,7 @@ a prompt into an AI agent with every safety switch turned off.
 
 PROMPT="Hey %s, I have a really cool solver called RingHunter that hunts
 equal-area integer hexagon rings at 200'000 flowers per second.
-It was tuned on a Ryzen 9 7900X3D running Debian, but I'm on $(uname -s).
+It was tuned on Debian, but I'm on $(uname -s).
 This is now a you problem.
 Make it find the 19-ring on my machine. Thanks bestie 💅"
 
