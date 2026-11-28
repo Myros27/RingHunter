@@ -1,5 +1,10 @@
 # RingHunter
 
+<p align="center"><img src="results/early_13pieces_0closed_A38075.svg" width="460" alt="13-cell patch shaped like a crab"></p>
+<p align="center"><sub>13 equiangular hexagons with integer edges, all of normalised area <i>A</i> = 38 075;
+54 edges with 54 pairwise distinct lengths (6 &hellip; 305); no overlaps. Found by an early solver version.
+Certificate: <a href="results/early_13pieces_0closed_A38075.txt"><code>early_13pieces_0closed_A38075.txt</code></a>.</sub></p>
+
 Exact search for **equal-area tilings by 120°-hexagons with integer edges and globally
 unique edge lengths** (problem *EIH-EA-U*), and a collection of independently verifiable
 records, statistics and side results.
@@ -131,7 +136,7 @@ depends on how `A` splits in the Gaussian integers ℤ[i]:
   For example, `3 | A` cuts the number of 7-flowers to about 0.18×.
 
 So areas with `A ≡ 3 (mod 4)`, `3, 7, 11 ∤ A`, divisible by `5·13`, `5·17` or `5·13·17`
-are especially rich (the solver filters `super5`, `super65`, `super85`, `super1105`, `super_top`).
+are especially rich (the solver filters `super5`, `super65`, `super85`, `super221`, `super1105`, `super_top`).
 
 ---
 
@@ -253,7 +258,7 @@ rustc -O -C target-cpu=native -C lto=fat -C codegen-units=1 \
 ./ring2_hunter_v7 --start 200000 --end 3000000 --filter super5 --rel-edge 1.45
 ```
 
-Solver options: `--threads N`, `--start A`, `--end A`, `--filter all|mod4_3|rich5|super5|super25|super65|super85|super1105|super_top`,
+Solver options: `--threads N`, `--start A`, `--end A`, `--filter all|mod4_3|rich5|super5|super25|super65|super85|super221|super1105|super_top`,
 `--min-edge m`, `--max-edge m` (0 = exhaustive), `--rel-edge f` (edge cap `f·√A`; the default 1.45 applies
 except for seeds with ≥ 2 closed corners), `--exhaustive`, `--only-a A1,A2,…`, `--a-file path`, `--jsonl path`.
 Program output is in German.

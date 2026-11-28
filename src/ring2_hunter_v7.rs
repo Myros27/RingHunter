@@ -2,6 +2,7 @@
 // v6b (fwd/rev bitsets) + 207x lower-RAM 1x-center-hash Multi-Blume Join
 // + 12M SPF sieve (fast up to A ~ 4.5M) + built-in cap-free i64 expansion on closed>=2 seeds
 // + super_top (65|A or 85|A or 25|A, 3,7,11 ∤ A) + --a-file + Exact i64 Eisenstein Verification
+// + super221 (13*17 | A, 3,5,7,11 ∤ A): Gaussian-rich class without the factor 5
 //
 // Compile (0 warnings):
 //   rustc -O -C target-cpu=native -C lto=fat -C codegen-units=1 ring2_hunter_v7.rs -o ring2_hunter_v7
@@ -1348,6 +1349,7 @@ fn passes_filter(a: i64, filter: &str) -> bool {
         "super65"   => (a & 3) == 3 && (a % 65) == 0 && (a % 3) != 0 && (a % 7) != 0 && (a % 11) != 0,
         "super85"   => (a & 3) == 3 && (a % 85) == 0 && (a % 3) != 0 && (a % 7) != 0 && (a % 11) != 0,
         "super1105" => (a & 3) == 3 && (a % 1105) == 0 && (a % 3) != 0 && (a % 7) != 0 && (a % 11) != 0,
+        "super221"  => (a & 3) == 3 && (a % 221) == 0 && (a % 3) != 0 && (a % 5) != 0 && (a % 7) != 0 && (a % 11) != 0,
         "super_top" => (a & 3) == 3 && (a % 3) != 0 && (a % 7) != 0 && (a % 11) != 0
                        && ((a % 65) == 0 || (a % 85) == 0 || (a % 25) == 0),
         _           => (a & 3) == 3,
