@@ -1,0 +1,75 @@
+EIH-EA-U: Equiangular Integer Hexagon Tiling with Equal Area and
+          Globally Unique Edge Lengths
+======================================================================
+
+1. Cells
+--------
+A cell H is a hexagon with all six interior angles exactly 120 degrees
+and positive integer edge lengths, listed counter-clockwise as
+
+    L(H) = (T, TR, BR, B, BL, TL),   all entries >= 1.
+
+(C) Closure.  The boundary closes iff
+
+    T - B = BR - TL = BL - TR = k(H)   (k(H) in Z).
+
+    k(H) = 0 for the regular hexagon; k(H) != 0 means "non-regular".
+
+(A) Area.  Area(H) = (sqrt(3)/4) * A(H), with the integer normalised area
+
+    A(H) = (T + TR + TL)^2 - TR^2 - TL^2 - B^2.
+
+    (A(H) counts unit equilateral triangles; a regular hexagon of side s
+    has A = 6 s^2.)
+
+2. Exact coordinates
+--------------------
+Vertices are points a*u0 + b*u1 of the Eisenstein (triangular) lattice,
+|u0| = |u1| = 1, angle(u0, u1) = 60 degrees, written as integer pairs (a, b).
+Edge i of a cell (i = 0..5 for T, TR, BR, B, BL, TL) points in direction
+
+    (1,0), (0,1), (-1,1), (-1,0), (0,-1), (1,-1).
+
+Then A(H) = |sum_i det(v_i, v_{i+1})| (shoelace formula in lattice units),
+and every geometric test below is exact integer arithmetic.
+
+3. Tilings
+----------
+Cells are indexed by axial coordinates (q, r) of the hexagonal grid.
+Cell edge i is shared with the grid neighbour at offset
+
+    (0,1), (1,0), (1,-1), (0,-1), (-1,0), (-1,1)       (i = 0..5),
+
+where it is that neighbour's edge (i + 3) mod 6.
+
+    V_1 = {(0,0)}                         1 cell,   6 edges
+    V_2 = hex distance <= 1               7 cells, 30 edges ("7-flower")
+    V_3 = hex distance <= 2              19 cells, 72 edges ("19-ring")
+
+Ring 2 of V_3 consists of 6 "bridges" (e.g. (1,1)) and 6 "corners"
+(e.g. (0,2)); a corner is "closed" if it and both adjacent bridges are
+present (a closed corner completes a second 7-flower around a ring-1 cell).
+
+A solution on a connected cell set V is an assignment of cells such that
+
+  (S) edge-to-edge: grid neighbours share a full edge with identical
+      endpoints, and no other edges overlap;
+  (E) no two cells overlap (positive-area intersection);
+  (A) all cells have the same normalised area A;
+  (U) all geometric edge lengths in the whole tiling are pairwise
+      distinct (each shared edge counted once).  This forces k(H) != 0.
+
+Goal: a solution on all of V_3 (19 cells).  Open.
+
+4. Degree-of-freedom heuristic
+------------------------------
+Edge lengths can be written as len(v,w) = g(p) + g(q) - g(v) - g(w) with a
+potential g on V union dV (37 variables for V_3, 3 linear gauge freedoms,
+34 degrees of freedom).  The equal-area conditions give the balance
+
+    chi(V) = |dV| - |V| - 1
+
+    V_1: chi = +4     V_2: chi = +4     V_3: chi = -2
+
+so V_3 is overdetermined: 18 quadrics in P^33.  At the regular point the
+variety is smooth of general type with K_X = O_X(+2).

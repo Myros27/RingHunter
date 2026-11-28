@@ -1,0 +1,12 @@
+# EIH-EA-U Exact Eisenstein Solution Certificate (v5 A-first Multi-Blume)
+pieces=10 closed_corners=0 overlapping_flowers=1 unique_edges=45 area_A=5455
+H0 q=0 r=0 kind=center L=[15,32,40,30,17,55] eisenstein_verts=[(0,0);(15,0);(15,32);(-25,72);(-55,72);(-55,55)]
+H1 q=0 r=1 kind=ring1 L=[18,20,64,15,23,61] eisenstein_verts=[(61,-84);(79,-84);(79,-64);(15,0);(0,0);(0,-23)]
+H2 q=1 r=0 kind=ring1 L=[27,7,89,2,32,64] eisenstein_verts=[(79,-64);(106,-64);(106,-57);(17,32);(15,32);(15,0)]
+H3 q=1 r=-1 kind=ring1 L=[2,83,1,41,44,40] eisenstein_verts=[(15,32);(17,32);(17,115);(16,116);(-25,116);(-25,72)]
+H4 q=0 r=-1 kind=ring1 L=[30,44,6,71,3,47] eisenstein_verts=[(-55,72);(-25,72);(-25,116);(-31,122);(-102,122);(-102,119)]
+H5 q=-1 r=0 kind=ring1 L=[29,17,47,34,12,52] eisenstein_verts=[(-84,55);(-55,55);(-55,72);(-102,119);(-136,119);(-136,107)]
+H6 q=-1 r=1 kind=ring1 L=[16,23,55,29,10,68] eisenstein_verts=[(-16,-23);(0,-23);(0,0);(-55,55);(-84,55);(-84,45)]
+C2 q=2 r=0 kind=iso_corner L=[180,4,11,177,7,8] eisenstein_verts=[(114,-72);(294,-72);(294,-68);(283,-57);(106,-57);(106,-64)]
+C3 q=2 r=-2 kind=iso_corner L=[26,88,22,5,109,1] eisenstein_verts=[(17,115);(43,115);(43,203);(21,225);(16,225);(16,116)]
+C5 q=-2 r=0 kind=iso_corner L=[59,12,28,62,9,31] eisenstein_verts=[(-195,107);(-136,107);(-136,119);(-164,147);(-226,147);(-226,138)]

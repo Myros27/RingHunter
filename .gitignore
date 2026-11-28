@@ -1,0 +1,23 @@
+# compiled solvers
+ring2_hunter
+ring2_hunter_v*
+!ring2_hunter_v*.rs
+*.exe
+target/
+
+# raw run output (large)
+*.log
+*.jsonl
+
+# python
+__pycache__/
+*.pyc
+
+# editor / OS
+.DS_Store
+*.swp
+
+# credentials
+token
+*.token
+.env
