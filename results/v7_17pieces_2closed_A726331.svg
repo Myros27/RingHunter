@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1590.42 -2035.42 3577.85 5096.22" style="background:#0b1120">
+<style>
+  .lbl { font-family: monospace; font-weight: 700; fill: #f8fafc; stroke: #080d19; paint-order: stroke; text-anchor: middle; dominant-baseline: central; }
+  .tag { font-family: sans-serif; font-weight: 700; fill: #f8fafc; stroke: #080d19; paint-order: stroke; text-anchor: middle; dominant-baseline: central; }
+</style>
+<polygon points="0.00,0.00 242.00,0.00 415.00,299.64 180.00,706.68 -71.00,706.68 -239.50,414.83" fill="#38bdf8" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="154.50,-773.36 311.50,-773.36 500.00,-446.87 242.00,0.00 0.00,0.00 -146.00,-252.88" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="500.00,-446.87 613.00,-446.87 892.50,37.24 741.00,299.64 415.00,299.64 242.00,0.00" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="415.00,299.64 741.00,299.64 890.00,557.72 692.50,899.80 291.50,899.80 180.00,706.68" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-71.00,706.68 180.00,706.68 291.50,899.80 -57.00,1503.42 -221.00,1503.42 -376.00,1234.95" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-528.50,414.83 -239.50,414.83 -71.00,706.68 -376.00,1234.95 -414.00,1234.95 -708.00,725.73" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-436.00,-252.88 -146.00,-252.88 0.00,0.00 -239.50,414.83 -528.50,414.83 -675.00,161.08" fill="#34d399" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="892.50,37.24 1277.50,37.24 1531.00,476.31 1484.00,557.72 890.00,557.72 741.00,299.64" fill="#a78bfa" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="291.50,899.80 692.50,899.80 720.00,947.43 340.00,1605.61 2.00,1605.61 -57.00,1503.42" fill="#a78bfa" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-1027.00,161.08 -675.00,161.08 -528.50,414.83 -708.00,725.73 -1183.00,725.73 -1268.00,578.50" fill="#a78bfa" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-229.00,-968.22 42.00,-968.22 154.50,-773.36 -146.00,-252.88 -436.00,-252.88 -539.00,-431.28" fill="#a78bfa" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="472.00,-1713.00 626.00,-1713.00 740.00,-1515.54 311.50,-773.36 154.50,-773.36 42.00,-968.22" fill="#fb923c" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="617.00,-453.80 1383.00,-453.80 1472.00,-299.64 1277.50,37.24 892.50,37.24 613.00,-446.87" fill="#fb923c" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="890.00,557.72 1484.00,557.72 1665.00,871.22 1621.00,947.43 720.00,947.43 692.50,899.80" fill="#facc15" fill-opacity="0.58" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-221.00,1503.42 -57.00,1503.42 2.00,1605.61 -652.00,2738.37 -681.00,2738.37 -807.50,2519.27" fill="#fb923c" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-1183.00,725.73 -708.00,725.73 -414.00,1234.95 -427.00,1257.47 -1007.00,1257.47 -1248.50,839.18" fill="#fb923c" fill-opacity="0.32" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<polygon points="-944.00,-431.28 -539.00,-431.28 -436.00,-252.88 -675.00,161.08 -1027.00,161.08 -1156.50,-63.22" fill="#facc15" fill-opacity="0.58" stroke="#cbd5e1" stroke-width="9.48" stroke-linejoin="round"/>
+<text class="lbl" x="121.00" y="0.00" font-size="62.59" stroke-width="18.78" transform="rotate(0 121.00 0.00)">242</text>
+<text class="lbl" x="328.50" y="149.82" font-size="62.59" stroke-width="18.78" transform="rotate(60 328.50 149.82)">346</text>
+<text class="lbl" x="297.50" y="503.16" font-size="62.59" stroke-width="18.78" transform="rotate(-60 297.50 503.16)">470</text>
+<text class="lbl" x="54.50" y="706.68" font-size="62.59" stroke-width="18.78" transform="rotate(0 54.50 706.68)">251</text>
+<text class="lbl" x="-155.25" y="560.75" font-size="62.59" stroke-width="18.78" transform="rotate(60 -155.25 560.75)">337</text>
+<text class="lbl" x="-119.75" y="207.41" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -119.75 207.41)">479</text>
+<text class="tag" x="87.75" y="354.64" font-size="68.85" stroke-width="17.52">H0</text>
+<text class="lbl" x="233.00" y="-773.36" font-size="62.59" stroke-width="18.78" transform="rotate(0 233.00 -773.36)">157</text>
+<text class="lbl" x="405.75" y="-610.11" font-size="62.59" stroke-width="18.78" transform="rotate(60 405.75 -610.11)">377</text>
+<text class="lbl" x="371.00" y="-223.43" font-size="62.59" stroke-width="18.78" transform="rotate(-60 371.00 -223.43)">516</text>
+<text class="lbl" x="-73.00" y="-126.44" font-size="62.59" stroke-width="18.78" transform="rotate(60 -73.00 -126.44)">292</text>
+<text class="lbl" x="4.25" y="-513.12" font-size="62.59" stroke-width="18.78" transform="rotate(-60 4.25 -513.12)">601</text>
+<text class="tag" x="177.00" y="-374.41" font-size="68.85" stroke-width="17.52">H1</text>
+<text class="lbl" x="556.50" y="-446.87" font-size="45.20" stroke-width="13.56" transform="rotate(0 556.50 -446.87)">113</text>
+<text class="lbl" x="752.75" y="-204.82" font-size="62.59" stroke-width="18.78" transform="rotate(60 752.75 -204.82)">559</text>
+<text class="lbl" x="816.75" y="168.44" font-size="62.59" stroke-width="18.78" transform="rotate(-60 816.75 168.44)">303</text>
+<text class="lbl" x="578.00" y="299.64" font-size="62.59" stroke-width="18.78" transform="rotate(0 578.00 299.64)">326</text>
+<text class="tag" x="567.25" y="-42.87" font-size="68.85" stroke-width="17.52">H2</text>
+<text class="lbl" x="815.50" y="428.68" font-size="62.59" stroke-width="18.78" transform="rotate(60 815.50 428.68)">298</text>
+<text class="lbl" x="791.25" y="728.76" font-size="62.59" stroke-width="18.78" transform="rotate(-60 791.25 728.76)">395</text>
+<text class="lbl" x="492.00" y="899.80" font-size="62.59" stroke-width="18.78" transform="rotate(0 492.00 899.80)">401</text>
+<text class="lbl" x="235.75" y="803.24" font-size="62.59" stroke-width="18.78" transform="rotate(60 235.75 803.24)">223</text>
+<text class="tag" x="535.00" y="610.55" font-size="68.85" stroke-width="17.52">H3</text>
+<text class="lbl" x="117.25" y="1201.61" font-size="62.59" stroke-width="18.78" transform="rotate(-60 117.25 1201.61)">697</text>
+<text class="lbl" x="-139.00" y="1503.42" font-size="62.59" stroke-width="18.78" transform="rotate(0 -139.00 1503.42)">164</text>
+<text class="lbl" x="-298.50" y="1369.19" font-size="62.59" stroke-width="18.78" transform="rotate(60 -298.50 1369.19)">310</text>
+<text class="lbl" x="-223.50" y="970.81" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -223.50 970.81)">610</text>
+<text class="tag" x="-42.25" y="1092.49" font-size="68.85" stroke-width="17.52">H4</text>
+<text class="lbl" x="-384.00" y="414.83" font-size="62.59" stroke-width="18.78" transform="rotate(0 -384.00 414.83)">289</text>
+<text class="lbl" x="-395.00" y="1234.95" font-size="26.29" stroke-width="7.89" transform="rotate(0 -395.00 1234.95)">38</text>
+<text class="lbl" x="-561.00" y="980.34" font-size="62.59" stroke-width="18.78" transform="rotate(60 -561.00 980.34)">588</text>
+<text class="lbl" x="-618.25" y="570.28" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -618.25 570.28)">359</text>
+<text class="tag" x="-389.50" y="788.66" font-size="68.85" stroke-width="17.52">H5</text>
+<text class="lbl" x="-291.00" y="-252.88" font-size="62.59" stroke-width="18.78" transform="rotate(0 -291.00 -252.88)">290</text>
+<text class="lbl" x="-601.75" y="287.95" font-size="62.59" stroke-width="18.78" transform="rotate(60 -601.75 287.95)">293</text>
+<text class="lbl" x="-555.50" y="-45.90" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -555.50 -45.90)">478</text>
+<text class="tag" x="-337.50" y="80.83" font-size="68.85" stroke-width="17.52">H6</text>
+<text class="lbl" x="1085.00" y="37.24" font-size="62.59" stroke-width="18.78" transform="rotate(0 1085.00 37.24)">385</text>
+<text class="lbl" x="1404.25" y="256.78" font-size="62.59" stroke-width="18.78" transform="rotate(60 1404.25 256.78)">507</text>
+<text class="lbl" x="1507.50" y="517.02" font-size="37.60" stroke-width="11.28" transform="rotate(-60 1507.50 517.02)">94</text>
+<text class="lbl" x="1187.00" y="557.72" font-size="62.59" stroke-width="18.78" transform="rotate(0 1187.00 557.72)">594</text>
+<text class="tag" x="1136.00" y="327.65" font-size="68.85" stroke-width="17.52">B2</text>
+<text class="lbl" x="706.25" y="923.62" font-size="26.29" stroke-width="7.89" transform="rotate(60 706.25 923.62)">55</text>
+<text class="lbl" x="530.00" y="1276.52" font-size="62.59" stroke-width="18.78" transform="rotate(-60 530.00 1276.52)">760</text>
+<text class="lbl" x="171.00" y="1605.61" font-size="62.59" stroke-width="18.78" transform="rotate(0 171.00 1605.61)">338</text>
+<text class="lbl" x="-27.50" y="1554.52" font-size="47.20" stroke-width="14.16" transform="rotate(60 -27.50 1554.52)">118</text>
+<text class="tag" x="331.50" y="1243.61" font-size="68.85" stroke-width="17.52">B3</text>
+<text class="lbl" x="-851.00" y="161.08" font-size="62.59" stroke-width="18.78" transform="rotate(0 -851.00 161.08)">352</text>
+<text class="lbl" x="-945.50" y="725.73" font-size="62.59" stroke-width="18.78" transform="rotate(0 -945.50 725.73)">475</text>
+<text class="lbl" x="-1225.50" y="652.12" font-size="62.59" stroke-width="18.78" transform="rotate(60 -1225.50 652.12)">170</text>
+<text class="lbl" x="-1147.50" y="369.79" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -1147.50 369.79)">482</text>
+<text class="tag" x="-898.25" y="461.16" font-size="68.85" stroke-width="17.52">B5</text>
+<text class="lbl" x="-93.50" y="-968.22" font-size="62.59" stroke-width="18.78" transform="rotate(0 -93.50 -968.22)">271</text>
+<text class="lbl" x="98.25" y="-870.79" font-size="62.59" stroke-width="18.78" transform="rotate(60 98.25 -870.79)">225</text>
+<text class="lbl" x="-487.50" y="-342.08" font-size="62.59" stroke-width="18.78" transform="rotate(60 -487.50 -342.08)">206</text>
+<text class="lbl" x="-384.00" y="-699.75" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -384.00 -699.75)">620</text>
+<text class="tag" x="-192.25" y="-607.81" font-size="68.85" stroke-width="17.52">B6</text>
+<text class="lbl" x="549.00" y="-1713.00" font-size="61.60" stroke-width="18.48" transform="rotate(0 549.00 -1713.00)">154</text>
+<text class="lbl" x="683.00" y="-1614.27" font-size="62.59" stroke-width="18.78" transform="rotate(60 683.00 -1614.27)">228</text>
+<text class="lbl" x="525.75" y="-1144.45" font-size="62.59" stroke-width="18.78" transform="rotate(-60 525.75 -1144.45)">857</text>
+<text class="lbl" x="257.00" y="-1340.61" font-size="62.59" stroke-width="18.78" transform="rotate(-60 257.00 -1340.61)">860</text>
+<text class="tag" x="391.00" y="-1242.75" font-size="68.85" stroke-width="17.52">C1</text>
+<text class="lbl" x="1000.00" y="-453.80" font-size="62.59" stroke-width="18.78" transform="rotate(0 1000.00 -453.80)">766</text>
+<text class="lbl" x="1427.50" y="-376.72" font-size="62.59" stroke-width="18.78" transform="rotate(60 1427.50 -376.72)">178</text>
+<text class="lbl" x="1374.75" y="-131.20" font-size="62.59" stroke-width="18.78" transform="rotate(-60 1374.75 -131.20)">389</text>
+<text class="lbl" x="615.00" y="-450.33" font-size="26.29" stroke-width="7.89" transform="rotate(-60 615.00 -450.33)">8</text>
+<text class="tag" x="1042.50" y="-263.27" font-size="68.85" stroke-width="17.52">C2</text>
+<text class="lbl" x="1574.50" y="714.47" font-size="62.59" stroke-width="18.78" transform="rotate(60 1574.50 714.47)">362</text>
+<text class="lbl" x="1643.00" y="909.33" font-size="35.20" stroke-width="10.56" transform="rotate(-60 1643.00 909.33)">88</text>
+<text class="lbl" x="1170.50" y="947.43" font-size="62.59" stroke-width="18.78" transform="rotate(0 1170.50 947.43)">901</text>
+<text class="tag" x="1178.75" y="796.89" font-size="68.85" stroke-width="17.52">C3</text>
+<text class="lbl" x="-325.00" y="2171.99" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -325.00 2171.99)">1308</text>
+<text class="lbl" x="-666.50" y="2738.37" font-size="26.29" stroke-width="7.89" transform="rotate(0 -666.50 2738.37)">29</text>
+<text class="lbl" x="-744.25" y="2628.82" font-size="62.59" stroke-width="18.78" transform="rotate(60 -744.25 2628.82)">253</text>
+<text class="lbl" x="-514.25" y="2011.34" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -514.25 2011.34)">1173</text>
+<text class="tag" x="-402.75" y="2101.41" font-size="68.85" stroke-width="17.52">C4</text>
+<text class="lbl" x="-420.50" y="1246.21" font-size="26.29" stroke-width="7.89" transform="rotate(-60 -420.50 1246.21)">26</text>
+<text class="lbl" x="-717.00" y="1257.47" font-size="62.59" stroke-width="18.78" transform="rotate(0 -717.00 1257.47)">580</text>
+<text class="lbl" x="-1127.75" y="1048.32" font-size="62.59" stroke-width="18.78" transform="rotate(60 -1127.75 1048.32)">483</text>
+<text class="lbl" x="-1215.75" y="782.45" font-size="52.40" stroke-width="15.72" transform="rotate(-60 -1215.75 782.45)">131</text>
+<text class="tag" x="-831.25" y="1006.75" font-size="68.85" stroke-width="17.52">C5</text>
+<text class="lbl" x="-741.50" y="-431.28" font-size="62.59" stroke-width="18.78" transform="rotate(0 -741.50 -431.28)">405</text>
+<text class="lbl" x="-1091.75" y="48.93" font-size="62.59" stroke-width="18.78" transform="rotate(60 -1091.75 48.93)">259</text>
+<text class="lbl" x="-1050.25" y="-247.25" font-size="62.59" stroke-width="18.78" transform="rotate(-60 -1050.25 -247.25)">425</text>
+<text class="tag" x="-796.25" y="-142.75" font-size="68.85" stroke-width="17.52">C6</text>
+<text x="-1493.70" y="-1835.52" font-family="monospace" font-size="56.33" fill="#94a3b8">v7: 17 Stuecke | 2 geschl. Ecken (3 Blumen) | A = 726331 | 68 Kanten (0 Dupl.)</text>
+</svg>

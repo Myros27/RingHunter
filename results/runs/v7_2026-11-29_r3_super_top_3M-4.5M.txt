@@ -1,0 +1,201 @@
+# Excerpt of the v7 run log (r3_super_top_3M-4.5M, 1380 lines): all non-status lines plus the last status line.
+# sha256 of the full original log: b1df566f036b2ff882ce3348ba80749e709fba1254d2f60fdc4a0cff4096c097
+# Command: ./ring2_hunter_v7 --filter super_top --start 3000001 --end 4500000 --jsonl hits.jsonl   (12 threads, 2026-11-29)
+
+SPF-Sieb (bis 12000000) gebaut in 72.38 ms (45.8 MB).
+Selbsttest OK in 9.56 ms: Dihedral-Roundtrip OK, A=5455 (1 Blume), A=108435 (35 Blumen, exakt 3 Triple-Blumen via 1x-Hash-Join!).
+Starte ring2_hunter_v7 (1x-Hash-Join · 12M-SPF · Cap-Free) | A=3000001..4500000 | filter=super_top | edge=1..1.45*sqrt(A) + cap-free auf closed>=2 | threads=12
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 2.93s] 13 Stuecke | 1 geschl. Ecken (2 ueberl. Blumen) | A = 3000575
+  EXACT i64 VERIFIED: 56 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_13pieces_1closed_A3000575.svg & v7_13pieces_1closed_A3000575.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=204  TR=705  BR=1447 B=265  BL=644  TL=1508
+    H1 ( 0, 1) [ring1        ]: T=365  TR=599  BR=1443 B=204  BL=760  TL=1282
+    H2 ( 1, 0) [ring1        ]: T=542  TR=292  BR=1856 B=129  BL=705  TL=1443
+    H3 ( 1,-1) [ring1        ]: T=129  TR=876  BR=1188 B=388  BL=617  TL=1447
+    H4 ( 0,-1) [ring1        ]: T=265  TR=617  BR=1723 B=18   BL=864  TL=1476
+    H5 (-1, 0) [ring1        ]: T=227  TR=644  BR=1476 B=344  BL=527  TL=1593
+    H6 (-1, 1) [ring1        ]: T=124  TR=760  BR=1508 B=227  BL=657  TL=1611
+    B4 (-1,-1) [bridge       ]: T=344  TR=864  BR=1176 B=121  BL=1087 TL=953 
+    B5 (-2, 1) [bridge       ]: T=107  TR=657  BR=1593 B=688  BL=76   TL=2174
+    C1 ( 0, 2) [iso_corner   ]: T=276  TR=303  BR=2407 B=365  BL=214  TL=2496
+    C2 ( 2, 0) [iso_corner   ]: T=2471 TR=281  BR=294  B=2460 BL=292  TL=283 
+    C3 ( 2,-2) [iso_corner   ]: T=1    TR=1319 BR=817  B=372  BL=948  TL=1188
+    C5 (-2, 0) [closed_corner]: T=688  TR=527  BR=953  B=651  BL=564  TL=916 
+========================================================================
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 2.93s] 14 Stuecke | 1 geschl. Ecken (2 ueberl. Blumen) | A = 3000575
+  EXACT i64 VERIFIED: 59 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_14pieces_1closed_A3000575.svg & v7_14pieces_1closed_A3000575.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=209  TR=930  BR=1128 B=232  BL=907  TL=1151
+    H1 ( 0, 1) [ring1        ]: T=738  TR=312  BR=1500 B=209  BL=841  TL=971 
+    H2 ( 1, 0) [ring1        ]: T=10   TR=985  BR=1445 B=65   BL=930  TL=1500
+    H3 ( 1,-1) [ring1        ]: T=65   TR=1201 BR=1067 B=126  BL=1140 TL=1128
+    H4 ( 0,-1) [ring1        ]: T=232  TR=1140 BR=816  B=339  BL=1033 TL=923 
+    H5 (-1, 0) [ring1        ]: T=234  TR=907  BR=923  B=547  BL=594  TL=1236
+    H6 (-1, 1) [ring1        ]: T=293  TR=841  BR=1151 B=234  BL=900  TL=1092
+    B3 ( 1,-2) [bridge       ]: T=126  TR=1663 BR=347  B=595  BL=1194 TL=816 
+    B4 (-1,-1) [bridge       ]: T=547  TR=1033 BR=683  B=416  BL=1164 TL=552 
+    B5 (-2, 1) [bridge       ]: T=113  TR=900  BR=1236 B=294  BL=719  TL=1417
+    C1 ( 0, 2) [iso_corner   ]: T=55   TR=687  BR=1653 B=738  BL=4    TL=2336
+    C2 ( 2, 0) [iso_corner   ]: T=1935 TR=82   BR=904  B=1032 BL=985  TL=1   
+    C4 ( 0,-2) [closed_corner]: T=339  TR=1194 BR=888  B=134  BL=1399 TL=683 
+    C6 (-2, 2) [open_corner  ]: T=1186 TR=648  BR=1092 B=113  BL=1721 TL=19  
+========================================================================
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 2.94s] 15 Stuecke | 1 geschl. Ecken (2 ueberl. Blumen) | A = 3000575
+  EXACT i64 VERIFIED: 64 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_15pieces_1closed_A3000575.svg & v7_15pieces_1closed_A3000575.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=231  TR=813  BR=1238 B=256  BL=788  TL=1263
+    H1 ( 0, 1) [ring1        ]: T=602  TR=572  BR=1224 B=231  BL=943  TL=853 
+    H2 ( 1, 0) [ring1        ]: T=564  TR=368  BR=1669 B=119  BL=813  TL=1224
+    H3 ( 1,-1) [ring1        ]: T=119  TR=1009 BR=1141 B=216  BL=912  TL=1238
+    H4 ( 0,-1) [ring1        ]: T=256  TR=912  BR=991  B=385  BL=783  TL=1120
+    H5 (-1, 0) [ring1        ]: T=312  TR=788  BR=1120 B=341  BL=759  TL=1149
+    H6 (-1, 1) [ring1        ]: T=41   TR=943  BR=1263 B=312  BL=672  TL=1534
+    B3 ( 1,-2) [bridge       ]: T=216  TR=1072 BR=958  B=249  BL=1039 TL=991 
+    B4 (-1,-1) [bridge       ]: T=341  TR=783  BR=1023 B=456  BL=668  TL=1138
+    C1 ( 0, 2) [iso_corner   ]: T=375  TR=232  BR=2284 B=602  BL=5    TL=2511
+    C2 ( 2, 0) [iso_corner   ]: T=2497 TR=367  BR=204  B=2496 BL=368  TL=203 
+    C3 ( 2,-2) [open_corner  ]: T=279  TR=805  BR=1408 B=12   BL=1072 TL=1141
+    C4 ( 0,-2) [closed_corner]: T=385  TR=1039 BR=480  B=928  BL=496  TL=1023
+    C5 (-2, 0) [open_corner  ]: T=291  TR=759  BR=1138 B=412  BL=638  TL=1259
+    C6 (-2, 2) [iso_corner   ]: T=1058 TR=284  BR=1534 B=1    BL=1341 TL=477 
+========================================================================
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 3.14s] 16 Stuecke | 1 geschl. Ecken (2 ueberl. Blumen) | A = 3000275
+  EXACT i64 VERIFIED: 66 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_16pieces_1closed_A3000275.svg & v7_16pieces_1closed_A3000275.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=368  TR=787  BR=909  B=609  BL=546  TL=1150
+    H1 ( 0, 1) [ring1        ]: T=279  TR=803  BR=1117 B=368  BL=714  TL=1206
+    H2 ( 1, 0) [ring1        ]: T=216  TR=994  BR=910  B=423  BL=787  TL=1117
+    H3 ( 1,-1) [ring1        ]: T=423  TR=1034 BR=494  B=838  BL=619  TL=909 
+    H4 ( 0,-1) [ring1        ]: T=609  TR=619  BR=791  B=946  BL=282  TL=1128
+    H5 (-1, 0) [ring1        ]: T=458  TR=546  BR=1128 B=753  BL=251  TL=1423
+    H6 (-1, 1) [ring1        ]: T=315  TR=714  BR=1150 B=458  BL=571  TL=1293
+    B2 ( 2,-1) [bridge       ]: T=665  TR=429  BR=1515 B=60   BL=1034 TL=910 
+    B5 (-2, 1) [bridge       ]: T=561  TR=571  BR=1423 B=42   BL=1090 TL=904 
+    B6 (-1, 2) [bridge       ]: T=424  TR=654  BR=1206 B=315  BL=763  TL=1097
+    C1 ( 0, 2) [open_corner  ]: T=28   TR=905  BR=1371 B=279  BL=654  TL=1622
+    C2 ( 2, 0) [open_corner  ]: T=318  TR=1341 BR=403  B=665  BL=994  TL=750 
+    C3 ( 2,-2) [open_corner  ]: T=60   TR=2853 BR=81   B=473  BL=2440 TL=494 
+    C4 ( 0,-2) [iso_corner   ]: T=946  TR=1    BR=1587 B=861  BL=86   TL=1502
+    C5 (-2, 0) [open_corner  ]: T=42   TR=251  BR=5099 B=25   BL=268  TL=5082
+    C6 (-2, 2) [closed_corner]: T=136  TR=763  BR=1293 B=561  BL=338  TL=1718
+========================================================================
+
+========================================================================
+[MULTI-BLUME-REKORD @ 9.07s] 14 Stuecke | 2 geschl. Ecken (3 ueberl. Blumen) | A = 3002155
+  EXACT i64 VERIFIED: 57 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_14pieces_2closed_A3002155.svg & v7_14pieces_2closed_A3002155.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=314  TR=575  BR=1385 B=499  BL=390  TL=1570
+    H1 ( 0, 1) [ring1        ]: T=231  TR=661  BR=1454 B=314  BL=578  TL=1537
+    H2 ( 1, 0) [ring1        ]: T=310  TR=600  BR=1429 B=335  BL=575  TL=1454
+    H3 ( 1,-1) [ring1        ]: T=335  TR=652  BR=1190 B=530  BL=457  TL=1385
+    H4 ( 0,-1) [ring1        ]: T=499  TR=457  BR=1667 B=34   BL=922  TL=1202
+    H5 (-1, 0) [ring1        ]: T=659  TR=390  BR=1202 B=618  BL=431  TL=1161
+    H6 (-1, 1) [ring1        ]: T=202  TR=578  BR=1570 B=659  BL=121  TL=2027
+    B2 ( 2,-1) [bridge       ]: T=79   TR=971  BR=1110 B=398  BL=652  TL=1429
+    B3 ( 1,-2) [bridge       ]: T=530  TR=226  BR=2000 B=197  BL=559  TL=1667
+    B4 (-1,-1) [bridge       ]: T=618  TR=922  BR=407  B=1049 BL=491  TL=838 
+    B5 (-2, 1) [bridge       ]: T=1118 TR=121  BR=1161 B=839  BL=400  TL=882 
+    C1 ( 0, 2) [iso_corner   ]: T=206  TR=366  BR=2477 B=231  BL=341  TL=2502
+    C3 ( 2,-2) [closed_corner]: T=398  TR=1135 BR=281  B=1307 BL=226  TL=1190
+    C5 (-2, 0) [closed_corner]: T=839  TR=431  BR=838  B=1082 BL=188  TL=1081
+========================================================================
+
+========================================================================
+[MULTI-BLUME-REKORD @ 11.42s] 15 Stuecke | 2 geschl. Ecken (3 ueberl. Blumen) | A = 3002935
+  EXACT i64 VERIFIED: 61 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_15pieces_2closed_A3002935.svg & v7_15pieces_2closed_A3002935.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=268  TR=884  BR=961  B=469  BL=683  TL=1162
+    H1 ( 0, 1) [ring1        ]: T=103  TR=1028 BR=1096 B=268  BL=863  TL=1261
+    H2 ( 1, 0) [ring1        ]: T=232  TR=953  BR=1027 B=301  BL=884  TL=1096
+    H3 ( 1,-1) [ring1        ]: T=301  TR=1019 BR=774  B=488  BL=832  TL=961 
+    H4 ( 0,-1) [ring1        ]: T=469  TR=832  BR=752  B=648  BL=653  TL=931 
+    H5 (-1, 0) [ring1        ]: T=768  TR=683  BR=931  B=349  BL=1102 TL=512 
+    H6 (-1, 1) [ring1        ]: T=69   TR=863  BR=1162 B=768  BL=164  TL=1861
+    B1 ( 1, 1) [bridge       ]: T=449  TR=811  BR=1061 B=232  BL=1028 TL=844 
+    B2 ( 2,-1) [bridge       ]: T=92   TR=1324 BR=722  B=397  BL=1019 TL=1027
+    B3 ( 1,-2) [bridge       ]: T=488  TR=955  BR=659  B=581  BL=862  TL=752 
+    B4 (-1,-1) [bridge       ]: T=349  TR=653  BR=1072 B=836  BL=166  TL=1559
+    C1 ( 0, 2) [open_corner  ]: T=334  TR=1316 BR=844  B=103  BL=1547 TL=613 
+    C2 ( 2, 0) [closed_corner]: T=499  TR=546  BR=1468 B=92   BL=953  TL=1061
+    C4 ( 0,-2) [closed_corner]: T=648  TR=862  BR=389  B=1331 BL=179  TL=1072
+    C6 (-2, 2) [iso_corner   ]: T=1064 TR=44   BR=1861 B=5    BL=1103 TL=802 
+========================================================================
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 12.30s] 16 Stuecke | 2 geschl. Ecken (3 ueberl. Blumen) | A = 3003775
+  EXACT i64 VERIFIED: 64 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_16pieces_2closed_A3003775.svg & v7_16pieces_2closed_A3003775.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=428  TR=718  BR=911  B=683  BL=463  TL=1166
+    H1 ( 0, 1) [ring1        ]: T=231  TR=1097 BR=792  B=428  BL=900  TL=989 
+    H2 ( 1, 0) [ring1        ]: T=1096 TR=71   BR=1439 B=449  BL=718  TL=792 
+    H3 ( 1,-1) [ring1        ]: T=449  TR=817  BR=872  B=488  BL=778  TL=911 
+    H4 ( 0,-1) [ring1        ]: T=683  TR=778  BR=496  B=1124 BL=337  TL=937 
+    H5 (-1, 0) [ring1        ]: T=739  TR=463  BR=937  B=818  BL=384  TL=1016
+    H6 (-1, 1) [ring1        ]: T=32   TR=900  BR=1166 B=739  BL=193  TL=1873
+    B2 ( 2,-1) [bridge       ]: T=469  TR=376  BR=1880 B=28   BL=817  TL=1439
+    B3 ( 1,-2) [bridge       ]: T=488  TR=1237 BR=593  B=391  BL=1334 TL=496 
+    B4 (-1,-1) [bridge       ]: T=818  TR=337  BR=1077 B=769  BL=386  TL=1028
+    B5 (-2, 1) [bridge       ]: T=1247 TR=193  BR=1016 B=776  BL=664  TL=545 
+    B6 (-1, 2) [bridge       ]: T=1019 TR=961  BR=989  B=32   BL=1948 TL=2   
+    C1 ( 0, 2) [open_corner  ]: T=116  TR=1076 BR=1057 B=231  BL=961  TL=1172
+    C2 ( 2, 0) [open_corner  ]: T=532  TR=8    BR=2778 B=469  BL=71   TL=2715
+    C3 ( 2,-2) [closed_corner]: T=28   TR=1930 BR=179  B=721  BL=1237 TL=872 
+    C5 (-2, 0) [closed_corner]: T=776  TR=384  BR=1028 B=807  BL=353  TL=1059
+========================================================================
+
+========================================================================
+[STUECK- & MULTI-BLUME-REKORD @ 660.29s] 17 Stuecke | 2 geschl. Ecken (3 ueberl. Blumen) | A = 3229915
+  EXACT i64 VERIFIED: 68 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_17pieces_2closed_A3229915.svg & v7_17pieces_2closed_A3229915.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=403  TR=929  BR=871  B=494  BL=838  TL=962 
+    H1 ( 0, 1) [ring1        ]: T=548  TR=1018 BR=776  B=403  BL=1163 TL=631 
+    H2 ( 1, 0) [ring1        ]: T=622  TR=738  BR=967  B=431  BL=929  TL=776 
+    H3 ( 1,-1) [ring1        ]: T=431  TR=1009 BR=724  B=578  BL=862  TL=871 
+    H4 ( 0,-1) [ring1        ]: T=494  TR=862  BR=1270 B=11   BL=1345 TL=787 
+    H5 (-1, 0) [ring1        ]: T=458  TR=838  BR=787  B=767  BL=529  TL=1096
+    H6 (-1, 1) [ring1        ]: T=49   TR=1163 BR=962  B=458  BL=754  TL=1371
+    B1 ( 1, 1) [bridge       ]: T=1439 TR=201  BR=1112 B=622  BL=1018 TL=295 
+    B2 ( 2,-1) [bridge       ]: T=302  TR=1054 BR=922  B=347  BL=1009 TL=967 
+    B3 ( 1,-2) [bridge       ]: T=578  TR=1066 BR=263  B=1585 BL=59   TL=1270
+    B5 (-2, 1) [bridge       ]: T=410  TR=754  BR=1096 B=451  BL=713  TL=1137
+    C1 ( 0, 2) [open_corner  ]: T=493  TR=1745 BR=295  B=548  BL=1690 TL=350 
+    C2 ( 2, 0) [closed_corner]: T=769  TR=271  BR=1579 B=302  BL=738  TL=1112
+    C3 ( 2,-2) [closed_corner]: T=347  TR=1507 BR=283  B=788  BL=1066 TL=724 
+    C4 ( 0,-2) [open_corner  ]: T=11   TR=59   BR=23056 B=18   BL=52   TL=23063
+    C5 (-2, 0) [open_corner  ]: T=451  TR=529  BR=1267 B=878  BL=102  TL=1694
+    C6 (-2, 2) [open_corner  ]: T=1707 TR=65   BR=1371 B=410  BL=1362 TL=74  
+========================================================================
+
+========================================================================
+[MULTI-BLUME-REKORD @ 2716.73s] 16 Stuecke | 3 geschl. Ecken (4 ueberl. Blumen) | A = 3818075
+  EXACT i64 VERIFIED: 63 Kanten (0 Duplikate, 0 Ueberlappung, exakt 120 deg)
+  Gespeichert: v7_16pieces_3closed_A3818075.svg & v7_16pieces_3closed_A3818075.txt (+ hits.jsonl)
+    H0 ( 0, 0) [center       ]: T=447  TR=631  BR=1469 B=520  BL=558  TL=1542
+    H1 ( 0, 1) [ring1        ]: T=16   TR=929  BR=1679 B=447  BL=498  TL=2110
+    H2 ( 1, 0) [ring1        ]: T=233  TR=828  BR=1482 B=430  BL=631  TL=1679
+    H3 ( 1,-1) [ring1        ]: T=430  TR=678  BR=1446 B=453  BL=655  TL=1469
+    H4 ( 0,-1) [ring1        ]: T=520  TR=655  BR=1281 B=625  BL=550  TL=1386
+    H5 (-1, 0) [ring1        ]: T=597  TR=558  BR=1386 B=554  BL=601  TL=1343
+    H6 (-1, 1) [ring1        ]: T=548  TR=498  BR=1542 B=597  BL=449  TL=1591
+    B1 ( 1, 1) [bridge       ]: T=748  TR=414  BR=1674 B=233  BL=929  TL=1159
+    B2 ( 2,-1) [bridge       ]: T=243  TR=961  BR=1199 B=526  BL=678  TL=1482
+    B3 ( 1,-2) [bridge       ]: T=453  TR=1162 BR=478  B=1256 BL=359  TL=1281
+    B4 (-1,-1) [bridge       ]: T=554  TR=550  BR=1573 B=351  BL=753  TL=1370
+    B5 (-2, 1) [bridge       ]: T=789  TR=449  BR=1343 B=592  BL=646  TL=1146
+    B6 (-1, 2) [bridge       ]: T=39   TR=736  BR=2110 B=548  BL=227  TL=2619
+    C2 ( 2, 0) [closed_corner]: T=146  TR=925  BR=1577 B=243  BL=828  TL=1674
+    C4 ( 0,-2) [closed_corner]: T=625  TR=359  BR=1856 B=342  BL=642  TL=1573
+    C6 (-2, 2) [closed_corner]: T=862  TR=227  BR=1591 B=789  BL=300  TL=1518
+========================================================================
+
+[Status 5878.1s | A~4500013] Rekord: 17 St. (2 geschl., A=3229915) | Max-Ecken: 3 (16 St.) | A_done: 11885 (2.0/s) | Blumen: 807087167 (137303/s) | Multi-Dist[1..7]: [807087167,1412920,1037,1,0,0,0]
+
+FERTIG in 5878.13s | Bester Stueck-Rekord: 17 (2 geschl., A=3229915) | Meiste geschl. Ecken: 3 (16 St., A=3818075)

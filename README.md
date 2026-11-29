@@ -63,18 +63,28 @@ All of these pass `verify_certificates.py` (U holds, 0 overlaps).
 | 16 | 1 | 2 | 65 | 86 131 | [`v5_16pieces_1closed_A86131`](results/v5_16pieces_1closed_A86131.txt) |
 | 16 | 2 | 3 | 64 | 493 195 | [`v7_16pieces_2closed_A493195`](results/v7_16pieces_2closed_A493195.txt) |
 | 16 | 2 | 3 | 65 | 751 075 | [`v6_16pieces_2closed_A751075`](results/v6_16pieces_2closed_A751075.txt) |
-| **17** | 2 | 3 | 68 | **1 219 915** | [`v7_17pieces_2closed_A1219915`](results/v7_17pieces_2closed_A1219915.txt) |
+| **17** | 2 | 3 | 68 | **726 331** | [`v7_17pieces_2closed_A726331`](results/v7_17pieces_2closed_A726331.txt) |
+| 17 | 2 | 3 | 68 | 1 219 915 | [`v7_17pieces_2closed_A1219915`](results/v7_17pieces_2closed_A1219915.txt) |
 | 17 | 2 | 3 | 68 | 1 294 075 | [`v6_17pieces_2closed_A1294075`](results/v6_17pieces_2closed_A1294075.txt) |
 | 17 | 2 | 3 | 68 | 2 824 835 | [`v6_17pieces_2closed_A2824835`](results/v6_17pieces_2closed_A2824835.txt) |
 | 16 | **3** | **4** | 63 | 2 362 795 | [`v7_16pieces_3closed_A2362795`](results/v7_16pieces_3closed_A2362795.txt) |
 | 16 | 3 (+ all 6 bridges) | 4 | 63 | 2 362 795 | [`v7_16pieces_3closed_6bridges_A2362795`](results/v7_16pieces_3closed_6bridges_A2362795.txt) |
+| 16 | 3 (+ all 6 bridges) | 4 | 63 | 3 818 075 | [`v7_16pieces_3closed_A3818075`](results/v7_16pieces_3closed_A3818075.txt) |
 
 * **Most cells in V_3: 17** (2 closed corners, i.e. 3 overlapping 7-flowers, 4 bridges and
-  4 open corners). Smallest area found: `A = 1 219 915`.
+  4 open corners). Smallest area found: `A = 726 331` (a prime, `≡ 3 mod 4`). The run that found it
+  covered every `A ≡ 3 (mod 4)` up to 1 219 915 with the edge cap `1.45·√A` and found no smaller
+  17-cell patch. Because of the cap this is not a proven minimum.
   Outside `V_3` (free growth in the plane) these 17-cell patches extend immediately to 21+ cells;
   that is not part of this repository.
-* **Most closed corners in V_3: 3** (4 overlapping 7-flowers), 16 cells, 63 distinct edges,
-  5 bridges, `A = 2 362 795`.
+* **Most closed corners in V_3: 3** (4 overlapping 7-flowers), 16 cells, 63 distinct edges.
+  Two independent examples so far: `A = 2 362 795` (5 bridges) and `A = 3 818 075`
+  (all 6 bridges, closed corners `C2, C4, C6` alternating with empty ones). In the second one the
+  best integer choice for the empty corner `C5` misses the area by only **646**.
+* **No single-cell extension.** For all 16- and 17-cell certificates here, we searched every way to
+  add one ring-2 cell, also after first removing one ring-2 cell, up to two steps deep.
+  Each free position has at most one free parameter, so the search is exact.
+  No extension satisfies (U) and is overlap-free.
 * **The missing bridge.** Removing the open corner `C2` from the 3-corner record, the missing
   bridge `B2` has exactly **3** solutions that keep (U) and are overlap-free.
   `B2 = [1351, 23, 897, 968, 406, 514]` gives a complete 6-bridge shell around ring 1
@@ -83,16 +93,17 @@ All of these pass `verify_certificates.py` (U holds, 0 overlaps).
   Reproduce with `python3 scripts/b2_shell_variant.py`.
 
 <p align="center">
-<img src="results/v7_17pieces_2closed_A1219915.svg" width="440" alt="17 cells, A=1219915">
+<img src="results/v7_17pieces_2closed_A726331.svg" width="440" alt="17 cells, A=726331">
 <img src="results/v6_17pieces_2closed_A2824835.svg" width="440" alt="17 cells, A=2824835">
 </p>
 <p align="center">
 <img src="results/v7_16pieces_3closed_A2362795.svg" width="440" alt="3 closed corners, A=2362795">
+<img src="results/v7_16pieces_3closed_A3818075.svg" width="440" alt="3 closed corners and 6 bridges, A=3818075">
 </p>
 
 ---
 
-## 2. Statistics over 1.5 billion 7-flowers, and what they suggest for V_3
+## 2. Statistics over 2.9 billion 7-flowers, and what they suggest for V_3
 
 One v7 run (`--start 200000 --end 3000000 --filter super5`, 24 threads, 6749 s) processed
 **80 001** areas (`A ≡ 3 mod 4`, `5 | A`, `3 ∤ A`, `7 ∤ A`) and joined every canonical
@@ -116,6 +127,18 @@ independently, with no hidden excess.
 Extrapolating the same model to the generic 19-ring (6 closed corners, χ = −2), the expected
 count over all of ℕ is a convergent sum (`∫ M⁻³ dM`). Our estimate is about **10⁻¹⁰**.
 This is a heuristic, not a proof of non-existence.
+
+A second series of runs (2026-11-29, 12 threads, logs in [`results/runs/`](results/runs/))
+covered three further area classes and agrees with the same model:
+
+| run | areas | flowers N | p | 2 corners: predicted / measured | 3 corners: predicted / measured |
+|---|---|---|---|---|---|
+| `mod4_3`, A ≤ 1 219 915 | 304 979 | 514 522 753 | 2.72·10⁻⁴ | 573 / 542 | 0.21 / 0 |
+| `super221` (13·17 \| A, 5 ∤ A), A ≤ 4.5M | 2 117 | 53 175 220 | 2.76·10⁻⁴ | 61 / 70 | 0.02 / 0 |
+| `super_top`, 3M < A ≤ 4.5M | 11 885 | 807 087 167 | 2.92·10⁻⁴ | 1031 / 1037 | 0.40 / 1 |
+
+Reaching 4 closed corners, which 18 cells in `V_3` require, would by this model take about
+`1/(15 p⁴) ≈ 10¹³` flowers (for p ≈ 2.9–3.1·10⁻⁴), which is one to two CPU-years at the current speed.
 
 ---
 
@@ -322,7 +345,7 @@ scripts/verify_certificates.py  independent exact verifier (stdlib only)
 scripts/generate_c6_chiral_19ring.py
 scripts/b2_shell_variant.py
 results/*.txt / *.svg           curated certificates and pictures
-results/runs/                   log excerpt of the 1.5-billion-flower run
+results/runs/                   log excerpts of all statistics runs
 ```
 
 Compiled binaries, raw logs (`*.log`) and raw hit streams (`*.jsonl`) are deliberately not
